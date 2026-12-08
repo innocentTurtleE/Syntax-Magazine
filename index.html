@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>SYNTAX</title>
+
+        <link rel="stylesheet" href="css/reset.css">
+        <link rel="stylesheet" href="css/var.css">
+        <link rel="stylesheet" href="css/components.css">
+        <link rel="stylesheet" href="css/style.css">
+
+    </head>
+
+    <body>
+        <header>
+            <div class="container header">
+                <!--left-->
+                <div class="logoContainer">
+                    <a href="index.html" class="logo">SYNTAX</a>
+                    <p class="logoSubtitle">know Your future.</p>
+                </div>
+
+                <!--center-->
+                <nav class="navLinks">
+                    <div class="searchInput">
+                        <input type="search" placeholder="Search...">
+                    </div>
+                    <div class="navBtns">
+                        <button type="button" class="active" data-category="all">All</button>
+                        <button type="button" data-category="architecture">Web Apps</button>
+                        <button type="button" data-category="http">HTTP &amp; APIs</button>
+                        <button type="button" data-category="security">Security</button>
+                    </div>
+                    
+                </nav>
+
+                <!--right-->
+                <div class="headerActions">
+                    <a href="publish.html" class="publishBtn">Publish</a>
+                </div>
+            </div>    
+        </header>
+
+        <main>
+            <section id="hero">
+                <div class="container heroGrid">
+                    <div class="heroSide" id="heroLeft"></div>
+
+                    <div class="heroCenter" id="heroCenter"></div>
+
+                    <div class="heroSide" id="heroRight"></div>
+                </div>
+            </section>
+
+            <section id="trending">
+                <div class="container trending">
+                    <h2>Explore Topics</h2>
+                    <div id="trendingGrid"></div>
+                </div>
+            </section>
+
+            <section id="editorsChoice" class="darkBand">
+                <div class="container editorChoice">
+                    <h2>Editors' Choice</h2>
+                    <div id="editorsGrid"></div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div class="container footerGrid">
+
+                <div class="footerBrand">
+                    <div class="logoContainer">
+                        <a href="index.html" class="logo">SYNTAX</a>
+                    </div>
+                    <p class="footerNote">
+                        An interactive digital tech magazine exploring 3-tier web architecture,
+                        AI systems, and modern network security.
+                    </p>
+                </div>
+
+                <div class="footerCol">
+                    <h3 class="footerHeading">Magazine</h3>
+                    <div class="footerLinks">
+                        <a href="index.html">Home</a>
+                        <a href="publish.html">Publish Article</a>
+                        <a href="about.html">About</a>
+                    </div>
+                </div>
+
+                <div class="footerCol">
+                    <h3 class="footerHeading">Coverage</h3>
+                    <div class="footerLinks">
+                        <a href="#hero">Featured</a>
+                        <a href="#trending">Explore Topics</a>
+                        <a href="#editorsChoice">Editors' Choice</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container footerBottom">
+                <p>© 2026 SYNTAX Magazine. Built With Ingenuity</p>
+                <p class="footerCredit">Team SYNTAX</p>
+            </div>
+        </footer>
+        <script type="module" src="js/main.js"></script>
+    </body>
+
+</html>

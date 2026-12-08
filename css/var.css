@@ -1,0 +1,23 @@
+:root{
+    --bg-main: #f8f8f8;
+    --bg-card: #ffffff;
+    --bg-dark: #111114;
+    --ink-primary: #121215;
+    --ink-muted: #64646f;
+
+
+    --accent: #2563eb;
+    --accent-grad: linear-gradient(135deg, #2563eb, #7c3aed);
+
+
+    --border-light: rgba(18, 18, 21, 0.1);
+    --border-dark: rgba(255, 255, 255, 0.14);
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-pill: 999px;
+
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06), 0 2px 6px rgba(0, 0, 0, 0.04);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08), 0 12px 28px rgba(0, 0, 0, 0.06);
+    --shadow-pop: 0 8px 20px rgba(37, 99, 235, 0.28);
+}

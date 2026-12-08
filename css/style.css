@@ -1,0 +1,126 @@
+body{
+    background: var(--bg-main);
+    color: var(--ink-primary); 
+    font-family: system-ui, -apple-system, sans-serif;
+}
+.heroGrid{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+.heroSide{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.heroCenter{
+    border-inline: 1px solid #e0e0e0;
+    padding-inline: 2rem;
+    padding-block: 2rem;
+    box-shadow:
+    8px 0 10px -6px rgba(0, 0, 0, 0.2),
+    -8px 0 10px -6px rgba(0, 0, 0, 0.2);
+}
+#trendingGrid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+#editorsGrid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+}
+.darkBand{
+    background: #111111;
+    color: #ffffff;
+}
+.darkBand .imgPlaceholder{
+    background-color: #2a2a2a;
+}
+.cardFeatured .cardTitle{
+    font-size: clamp(1.75rem, 2.5vw, 2.5rem);
+}
+.cardTitle{
+    font-size: 1.1rem;
+}
+.cardMeta{
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+section {
+    padding-block: 3rem; 
+}
+h2{
+    margin-bottom: 1.5rem;
+    margin-top: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid;
+}
+
+.heroGrid > *,
+#trendingGrid > *,
+#editorsGrid > * {
+    min-width: 0;
+}
+
+/* Stops horizontal scrollbars without breaking your sticky header */
+html,
+body {
+    overflow-x: clip;
+}
+@media (max-width: 820px) {
+    .header {
+        flex-wrap: wrap;
+        row-gap: 0.85rem;
+    }
+
+    .navLinks {
+        order: 3;
+        width: 100%;
+    }
+
+    .searchInput,
+    .searchInput input {
+        width: 100%;
+    }
+
+    .navBtns {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 680px) {
+    .navBtns button {
+        flex: 1 1 auto;
+        text-align: center;
+    }
+    section {
+        padding-block: 2rem;
+    }
+
+    .heroGrid,
+    #trendingGrid,
+    #editorsGrid {
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+    }
+    .heroCenter {
+        order: -1;
+        border-inline: none;
+        padding-inline: 1.75rem;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.301);
+        box-shadow: 0 8px 20px -6px rgba(0, 0, 0, 0.2);
+        padding-bottom: 1.75rem;
+    }
+    .heroCenter .imgPlaceholder{
+        aspect-ratio: 16/16;
+    }
+    .heroSide {
+        gap: 1.75rem;
+    }
+}

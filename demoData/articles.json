@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "title": "The Presentation Tier: Designing and Assembling a 4-Page Electronic Magazine in a 3-Tier Web App",
+    "category": "architecture",
+    "categoryLabel": "3-Tier",
+    "placement": "hero-center",
+    "author": "Adham",
+    "readTime": "6 min read",
+    "date": "Dec 8, 2026",
+    "image": "./images/art-1.jpg",
+    "excerpt": "How the frontend presentation layer brings together modular layouts, responsive navigation, and structured content to deliver a cohesive 4-page digital magazine on top of a 3-tier architecture.",
+    "content": [
+      "In a 3-tier web application, the Presentation Tier is everything the reader sees, taps, and scrolls inside the browser. For a four-page electronic magazine, its job is to organize articles cleanly across desktop, tablet, and mobile screens without ever touching raw database storage directly.",
+      "By splitting visual tokens into var.css, reusable interface components into components.css, and responsive layouts into style.css, the frontend stays modular and consistent across every page—from the editorial homepage and article reader to the publish portal and architecture guide.",
+      "Instead of hardcoding content into HTML, the presentation layer fetches structured JSON data asynchronously and renders each card dynamically, proving how clean UI design and decoupled backend data work hand in hand."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Frontend vs. Backend Boundaries: What Belongs in the Browser UI—and What Must Stay Hidden?",
+    "category": "architecture",
+    "categoryLabel": "3-Tier",
+    "placement": "hero-side",
+    "author": "Adham",
+    "readTime": "4 min read",
+    "date": "Dec 7, 2026",
+    "image": "./images/art-2.jpg",
+    "excerpt": "Designing clear boundaries between visible client-side components and protected server logic so sensitive data never leaks into browser DevTools.",
+    "content": [
+      "Every HTML tag, CSS rule, and JavaScript file loaded into a browser is completely visible to anyone who opens Inspect Element. That makes drawing a strict design boundary between the frontend and backend essential from day one.",
+      "The frontend should handle layout, accessibility, search filtering, and smooth user feedback, while authentication checks, permission rules, and sensitive records belong strictly on the server and database tiers.",
+      "Designing interfaces around this separation keeps the magazine fast for readers while ensuring private system details never travel to the client."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "The Three Tiers Explained: How Frontend, Backend, and Database Layers Divide Responsibilities",
+    "category": "architecture",
+    "categoryLabel": "3-Tier",
+    "placement": "hero-side",
+    "author": "Yassien",
+    "readTime": "5 min read",
+    "date": "Dec 7, 2026",
+    "image": "./images/art-3.jpg",
+    "excerpt": "A complete breakdown of the Presentation, Application, and Data tiers—including where sensitive data is stored and how requests move between layers.",
+    "content": [
+      "A 3-tier web application divides software into three independent layers: the Frontend (Presentation Tier), the Backend (Application Tier), and the Database (Data Tier).",
+      "The Frontend runs on the user's device to display interfaces and collect input. The Backend receives those requests on a server, runs validation and business logic, and decides what data is allowed to be read or written. The Database sits behind the backend as the dedicated storage layer holding sensitive records.",
+      "Because each tier communicates only with its adjacent layer, developers can update the interface, scale the server, or lock down the database independently without breaking the rest of the application."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Client-Server Request-Response Cycle: How HTTP GET and POST Move and Expose Data",
+    "category": "http",
+    "categoryLabel": "HTTP & APIs",
+    "placement": "hero-side",
+    "author": "Yassien",
+    "readTime": "5 min read",
+    "date": "Dec 6, 2026",
+    "image": "./images/art-4.jpg",
+    "excerpt": "Tracing every step of a browser-to-server exchange—including where submitted data appears in GET URLs versus POST request bodies.",
+    "content": [
+      "Every click inside a web application triggers a Client-Server request-response cycle: the browser (client) sends an HTTP request to the server, the server processes it and queries the database if needed, and an HTTP response returns to update the page.",
+      "HTTP GET requests retrieve data and attach parameters directly inside the visible URL query string—useful for linking to a specific story like article.html?id=4, but risky for sensitive fields because URLs get stored in browser history and server logs.",
+      "HTTP POST requests place data inside the HTTP request body rather than the address bar, making POST the right choice when publishing articles, logging in, or sending private form inputs to the backend."
+    ]
+  },
+  {
+    "id": 5,
+    "title": "HTTPS in Transit, APIs at the Gate: How Database Isolation Blocks Direct Access",
+    "category": "security",
+    "categoryLabel": "Security",
+    "placement": "hero-side",
+    "author": "Yassien",
+    "readTime": "6 min read",
+    "date": "Dec 6, 2026",
+    "image": "./images/art-5.jpg",
+    "excerpt": "How TLS encryption protects requests traveling across the network while backend APIs and a separate database tier stop clients from touching stored records directly.",
+    "content": [
+      "Securing sensitive data in a 3-tier web app requires protecting two distinct stages: data in transit across the network, and data at rest inside storage.",
+      "HTTPS encrypts the communication channel between client and server so third parties on public Wi-Fi or shared routers cannot read or tamper with requests as they travel.",
+      "Meanwhile, isolating the database on its own private tier—accessible only through controlled backend APIs—ensures no browser or external user can connect straight to the database engine. Every query must pass through server-side checks first."
+    ]
+  },
+  {
+    "id": 6,
+    "title": "HTTP vs. HTTPS: What Can a Network Eavesdropper Actually See on Unencrypted Traffic?",
+    "category": "security",
+    "categoryLabel": "Security",
+    "placement": "trending",
+    "author": "Mariam",
+    "readTime": "4 min read",
+    "date": "Dec 5, 2026",
+    "image": "./images/art-6.jpg",
+    "excerpt": "Comparing plain HTTP against encrypted HTTPS side by side to see how encryption protects data sent over a network from interception and inspection.",
+    "content": [
+      "When a website runs over plain HTTP, every request and response travels across routers and networks as readable plaintext. Anyone monitoring the connection can view visited paths, form submissions, passwords, and returned page content in full.",
+      "Switching to HTTPS wraps that HTTP traffic inside TLS encryption. A network observer can still see which domain you connected to, but all URL paths, submitted forms, cookies, and JSON responses appear as unreadable ciphertext.",
+      "HTTPS also authenticates the server through digital certificates and verifies data integrity, blocking attackers from secretly altering pages while in transit."
+    ]
+  },
+  {
+    "id": 7,
+    "title": "How APIs and JSON Connect the Frontend to the Server Without Exposing the Database",
+    "category": "http",
+    "categoryLabel": "HTTP & APIs",
+    "placement": "trending",
+    "author": "Hamza",
+    "readTime": "4 min read",
+    "date": "Dec 5, 2026",
+    "image": "./images/art-7.jpg",
+    "excerpt": "Why modern web apps exchange lightweight JSON payloads through structured API endpoints instead of coupling the interface directly to database tables.",
+    "content": [
+      "An Application Programming Interface (API) acts as the strict contract between the frontend and the backend. Rather than letting the browser run raw database commands, the frontend calls specific endpoints to request or submit data.",
+      "JSON (JavaScript Object Notation) is the universal language those endpoints speak—storing structured fields like titles, authors, categories, and timestamps in a lightweight text format that JavaScript parses natively.",
+      "Because the frontend only depends on consistent JSON responses, a magazine can run on a local mock JSON file during prototyping and later switch to a live server API without rewriting its UI."
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Are HTTPS and Database Separation Enough? Weak Passwords, App Flaws, and SQL Injection",
+    "category": "security",
+    "categoryLabel": "Security",
+    "placement": "trending",
+    "author": "Mousa",
+    "readTime": "5 min read",
+    "date": "Dec 4, 2026",
+    "image": "./images/art-8.jpg",
+    "excerpt": "Evaluating the real limits of transport encryption and 3-tier isolation when weak credentials or poorly coded backend logic leave doors open.",
+    "content": [
+      "HTTPS and database isolation stop network eavesdropping and direct database connections, yet neither defense makes a web application invulnerable on its own.",
+      "If users rely on weak or reused passwords, an attacker can log in legitimately over a fully encrypted HTTPS connection. Similarly, if the backend code inserts raw user input straight into database queries, an attacker can exploit SQL Injection right through the official API tier.",
+      "Application bugs, broken access controls, and unpatched dependencies prove that HTTPS and database separation must be paired with secure coding, parameterized queries, and strong authentication."
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Decoding HTTP Status Codes: From 200 OK to 404 Not Found and 500 Server Error",
+    "category": "http",
+    "categoryLabel": "HTTP & APIs",
+    "placement": "editorsChoice",
+    "author": "Eyad",
+    "readTime": "5 min read",
+    "date": "Dec 3, 2026",
+    "image": "./images/art-9.jpg",
+    "excerpt": "How three-digit server response codes tell browsers whether a request succeeded, failed due to bad input, or hit a backend crash.",
+    "content": [
+      "Every HTTP response begins with a three-digit status code summarizing what happened on the server. Codes in the 200 range—like 200 OK or 201 Created—confirm that a GET fetch or POST submission succeeded.",
+      "Codes in the 400 range signal client-side issues: 400 Bad Request means malformed data, 401 Unauthorized flags missing login credentials, and 404 Not Found tells the browser the requested article ID does not exist.",
+      "Codes in the 500 range—such as 500 Internal Server Error—point to failures inside the backend or database tier, helping developers pinpoint exactly which layer broke during debugging."
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Evaluating 3-Tier Protection: What HTTPS and Database Isolation Actually Guard Against",
+    "category": "security",
+    "categoryLabel": "Security",
+    "placement": "editorsChoice",
+    "author": "Mariam",
+    "readTime": "6 min read",
+    "date": "Dec 2, 2026",
+    "image": "./images/art-10.jpg",
+    "excerpt": "Synthesizing Project 9's main research question: mapping which exact threats HTTPS and database separation neutralize—and where layered defense must step in.",
+    "content": [
+      "To evaluate how effectively a 3-tier web app protects sensitive data, each safeguard must be matched to its exact threat. HTTPS stops packet sniffing, public Wi-Fi interception, and man-in-the-middle tampering while data travels between client and server.",
+      "Database separation and backend APIs stop direct external connections to the data store, shielding credentials and stored tables from anyone inspecting the frontend code.",
+      "Together, they form a strong architectural foundation—but full protection still requires defense in depth: strict input validation against SQL Injection, strong password enforcement, and regular testing of application logic."
+    ]
+  }
+]
